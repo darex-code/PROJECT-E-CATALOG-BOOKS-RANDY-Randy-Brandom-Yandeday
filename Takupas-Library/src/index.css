@@ -1,0 +1,21 @@
+/* ===========================================
+   INDEX.CSS - IMPORT SEMUA STYLESHEET
+   Import semua CSS dalam urutan yang benar
+   =========================================== */
+
+/* Import Variables First */
+@import './CSS/_variables.css';
+
+/* Import Base Styles */
+@import './CSS/_base.css';
+
+/* Import Component Styles */
+@import './CSS/Login.css';
+@import './CSS/Home.css';
+@import './CSS/AdminPanel.css';
+@import './CSS/Loading.css';
+@import './CSS/RotatingTeks.css';
+@import './CSS/TiltedCard.css';
+
+/* Import App Styles Last */
+@import './App.css';

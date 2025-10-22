@@ -1,0 +1,247 @@
+/* ===============================
+   LOGIN.CSS - Exam Mastery Hub
+   =============================== */
+
+   html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+
+.login-container {
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+}
+
+/* Header */
+.login-header {
+  position: absolute;
+  top: -60px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.login-logo {
+  height: 100px;
+  width: auto;
+  position:relative;
+  top: 50px;
+  right:20px;
+}
+
+.brand-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #4a90e2;
+  letter-spacing: 1px;
+}
+
+/* Main Container */
+.main-container {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.left-side {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  text-align: center;
+   background: url("../images/p2.jpg") center center no-repeat;
+  background-size: cover; /* 🔥 gambar memenuhi seluruh box */
+}
+
+.main-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.main-subtitle {
+  font-size: 18px;
+  color: #7f8c8d;
+  max-width: 400px;
+  line-height: 1.6;
+}
+
+/* Login Card */
+.login-card {
+  flex: 0 0 750px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 50px 90px;
+  box-shadow: -2px 0 15px rgba(0, 0, 0, 0.05);
+}
+
+.login-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.login-subtitle {
+  color: #7f8c8d;
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #34495e;
+  font-size: 14px;
+}
+
+.form-group input {
+  padding: 14px 16px;
+  border: 2px solid #bdc3c7;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #ffffff;
+  color: #2c3e50;
+  transition: border-color 0.3s ease;
+  width: 100%;
+}
+
+/* Password wrapper */
+.password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #95a5a6;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.toggle-password:hover {
+  color: #4a90e2;
+}
+
+/* Links & Buttons */
+.forgot-password {
+  text-align: right;
+}
+
+.link {
+  color: #4a90e2;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.link:hover {
+  color: #357abd;
+}
+
+.error-text {
+  color: #e74c3c;
+  font-size: 14px;
+  text-align: center;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #14b8a6 0%, #06b6d4 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-submit:hover {
+  background: linear-gradient(135deg, #0d9488 0%, #0891b2 100%);
+  transform: translateY(-1px);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 25px 0;
+  color: #95a5a6;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.google-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #ffffff;
+  color: #34495e;
+  border: 2px solid #bdc3c7;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: border-color 0.3s ease, transform 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.google-btn:hover {
+  border-color: #95a5a6;
+  transform: translateY(-1px);
+}
+
+.google-icon {
+  width: 20px;
+  height: 20px;
+  background-color: #4285f4;
+  border-radius: 2px;
+}
+
+.login-footer {
+  text-align: center;
+  margin-top: 20px;
+  color: #7f8c8d;
+  font-size: 14px;
+}
